@@ -141,18 +141,18 @@ The panel below is generated from the **GitHub REST API** by this repository's o
 <!-- PROFILE-DATA:START -->
 <table>
 <tr><th align="left">METRIC</th><th align="left">LIVE VALUE</th><th align="left">SOURCE</th></tr>
-<tr><td>Public repositories</td><td>46</td><td>GitHub account API</td></tr>
+<tr><td>Public repositories</td><td>50</td><td>GitHub account API</td></tr>
 <tr><td>Followers</td><td>1</td><td>GitHub account API</td></tr>
 <tr><td>Following</td><td>5</td><td>GitHub account API</td></tr>
 <tr><td>Stars across owned public repositories</td><td>3</td><td>GitHub repositories API · forks excluded</td></tr>
 <tr><td>Forks across owned public repositories</td><td>4</td><td>GitHub repositories API · forks excluded</td></tr>
-<tr><td>Owned public repositories pushed in the last 30 days</td><td>6</td><td>GitHub repositories API</td></tr>
+<tr><td>Owned public repositories pushed in the last 30 days</td><td>9</td><td>GitHub repositories API</td></tr>
 <tr><td>LavaStatus stars</td><td>0</td><td><a href="https://github.com/BallisticOK/LavaStatus">LavaStatus repository</a></td></tr>
 <tr><td>LavaStatus forks</td><td>1</td><td><a href="https://github.com/BallisticOK/LavaStatus">LavaStatus repository</a></td></tr>
 <tr><td>LavaStatus open issues / PRs</td><td>0</td><td><a href="https://github.com/BallisticOK/LavaStatus/issues">GitHub tracker</a></td></tr>
 <tr><td>LavaStatus primary language</td><td>Not specified</td><td><a href="https://github.com/BallisticOK/LavaStatus">Repository metadata</a></td></tr>
 <tr><td>LavaStatus last push</td><td>2026-12-17 16:47 UTC</td><td>GitHub repository API</td></tr>
-<tr><td>Last successful data refresh</td><td>2026-12-23 06:14 UTC</td><td>GitHub Actions · UTC</td></tr>
+<tr><td>Last successful data refresh</td><td>2026-12-24 06:22 UTC</td><td>GitHub Actions · UTC</td></tr>
 </table>
 <!-- PROFILE-DATA:END -->
 
